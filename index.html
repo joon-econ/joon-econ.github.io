@@ -60,7 +60,7 @@
     </figure>
     <div>
       <h1>Joonhong Ahn</h1>
-      <p class="role">Associate Research Fellow<br>(Economics Research Team Manager)<br>National Pension Research Institute</p>
+      <p class="role">Associate Research Fellow (Economics Research Team Manager)<br>National Pension Research Institute</p>
       <p>Hello, thank you for visiting my website. I am an applied microeconomist focused on the labor market.</p>
       <p class="fields"><strong>Research fields:</strong> Labor Economics · Health Economics · Pension Economics</p>
       <p class="links"><a href="cv.pdf">CV (PDF)</a> &nbsp;·&nbsp; <a href="#research">Working papers</a> &nbsp;·&nbsp; <a href="mailto:jahn.econ@nps.or.kr">Email</a></p>
@@ -123,19 +123,43 @@
 
   <section id="literature-review">
     <h2>Literature Review</h2>
-    <p class="meta">One paper review a day — brief notes on recent and classic studies in applied microeconomics</p>
+    <p class="meta">One paper a day — brief notes on recent and classic studies in labor economics.</p>
 
-    <!-- Daily entries live in literature-review/entries/*.md.
-         Run literature-review/build.py to regenerate the block below,
-         newest first. Do not edit between the LITREV markers by hand. -->
-    <!-- LITREV:START -->
-    <article class="entry">
-      <div class="date">December 19, 2026</div>
-      <h3>“Financial Incentives to Postpone Retirement and Further Effects on Employment: Evidence from a Natural Experiment”</h3>
-      <div class="meta">Barbara Hanel, <em>Labour Economics</em>, 17(3), 474–486, 2010 · <a href="literature-review/2026-12-19-hanel-2010.pdf">Full review (PDF)</a></div>
-      <p>Hanel (2010) exploits a German pension reform that introduced permanent benefit reductions for early pension claimants to examine its effects on pension claiming and employment exit. The reform is estimated to postpone pension claiming by approximately 14 months, while delaying employment exit by only 10 months on average. This disparity suggests that financial incentives to delay pension claiming do not necessarily induce an equivalent extension of working lives, particularly among women and individuals with low pension entitlements.</p>
-    </article>
-    <!-- LITREV:END -->
+    <!-- Entries are loaded from literature-review/entries.js -->
+    <div id="litrev-list"></div>
+    <script src="literature-review/entries.js"></script>
+    <script>
+      (function () {
+        var list = document.getElementById("litrev-list");
+        LITREV_ENTRIES.forEach(function (e) {
+          var article = document.createElement("article");
+          article.className = "entry";
+          var date = document.createElement("div");
+          date.className = "date";
+          date.textContent = e.date;
+          var h3 = document.createElement("h3");
+          h3.textContent = "\u201C" + e.title + "\u201D";
+          var meta = document.createElement("div");
+          meta.className = "meta";
+          meta.appendChild(document.createTextNode(e.authors + ", "));
+          var em = document.createElement("em");
+          em.textContent = e.journal;
+          meta.appendChild(em);
+          meta.appendChild(document.createTextNode(", " + e.citation + " \u00B7 "));
+          var a = document.createElement("a");
+          a.href = "literature-review/" + e.pdf;
+          a.textContent = "Full review (PDF)";
+          meta.appendChild(a);
+          var p = document.createElement("p");
+          p.textContent = e.summary;
+          article.appendChild(date);
+          article.appendChild(h3);
+          article.appendChild(meta);
+          article.appendChild(p);
+          list.appendChild(article);
+        });
+      })();
+    </script>
   </section>
 
   <section id="contact">
