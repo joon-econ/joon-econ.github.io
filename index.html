@@ -35,7 +35,7 @@
   .meta{color:var(--muted);font-size:15px}
   .links{font-family:Helvetica,Arial,sans-serif;font-size:13px}
   .placeholder{color:#8a8f98}
-  .entry{border-top:1px solid var(--line);padding:22px 0 6px}
+  .entry{border-top:1px solid var(--line);padding:14px 0 10px}
   .entry .date{font-family:Helvetica,Arial,sans-serif;font-size:13px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
   .entry h3{margin:6px 0 4px}
   .entry dl{display:grid;grid-template-columns:110px 1fr;gap:4px 18px;margin:14px 0}
@@ -60,7 +60,7 @@
     </figure>
     <div>
       <h1>Joonhong Ahn</h1>
-      <p class="role">Associate Research Fellow (Economics Research Team Manager)<br>National Pension Research Institute</p>
+      <p class="role">Associate Research Fellow<br>(Economics Research Team Manager)<br>National Pension Research Institute</p>
       <p>Hello, thank you for visiting my website. I am an applied microeconomist focused on the labor market.</p>
       <p class="fields"><strong>Research fields:</strong> Labor Economics · Health Economics · Pension Economics</p>
       <p class="links"><a href="cv.pdf">CV (PDF)</a> &nbsp;·&nbsp; <a href="#research">Working papers</a> &nbsp;·&nbsp; <a href="mailto:jahn.econ@nps.or.kr">Email</a></p>
@@ -150,12 +150,9 @@
           a.href = "literature-review/" + e.pdf;
           a.textContent = "Full review (PDF)";
           meta.appendChild(a);
-          var p = document.createElement("p");
-          p.textContent = e.summary;
           article.appendChild(date);
           article.appendChild(h3);
           article.appendChild(meta);
-          article.appendChild(p);
           list.appendChild(article);
         });
       })();

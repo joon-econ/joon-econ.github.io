@@ -9,7 +9,7 @@
 //   authors: "Author Name",
 //   journal: "Journal Name",
 //   citation: "12(3), 100–120, 2024",
-//   summary: "Two or three sentences summarizing the paper.",
+//
 //   pdf: "2026-12-20-author-2024.pdf"
 // },
 
@@ -20,7 +20,6 @@ const LITREV_ENTRIES = [
     authors: "Barbara Hanel",
     journal: "Labour Economics",
     citation: "17(3), 474–486, 2010",
-    summary: "Hanel (2010) exploits a German pension reform that introduced permanent benefit reductions for early pension claimants to examine its effects on pension claiming and employment exit. The reform is estimated to postpone pension claiming by approximately 14 months, while delaying employment exit by only 10 months on average. This disparity suggests that financial incentives to delay pension claiming do not necessarily induce an equivalent extension of working lives, particularly among women and individuals with low pension entitlements.",
     pdf: "2026-12-19-hanel-2010.pdf"
   }
 ];
