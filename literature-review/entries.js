@@ -9,11 +9,18 @@
 //   authors: "Author Name",
 //   journal: "Journal Name",
 //   citation: "12(3), 100–120, 2024",
-//
 //   pdf: "2026-12-20-author-2024.pdf"
 // },
 
 const LITREV_ENTRIES = [
+  {
+    date: "December 22, 2026",
+    title: "The H-1B Wage Gap and the Bonus Bias",
+    authors: "George J. Borjas",
+    journal: "NBER Working Paper",
+    citation: "No. 36141, 2026",
+    pdf: "2026-12-22-borjas-2026.pdf"
+  },
   {
     date: "December 20, 2026",
     title: "The Effects of Pension Rights and Retirement Age on Training Participation: Evidence from a Natural Experiment",
